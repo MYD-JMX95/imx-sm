@@ -105,17 +105,17 @@ int32_t BRD_SM_SerialDevicesInit(void)
     /* Init the bus expander */
     PCAL6408A_GetDefaultConfig(&pcal6408Config);
     pcal6408Config.inputLatch = 0xFFU;
-    if (!PCAL6408A_Init(&g_pcal6408aDev, &pcal6408Config))
-    {
-        status = SM_ERR_HARDWARE_ERROR;
-    }
-    else
-    {
-        if (!PCAL6408A_IntMaskSet(&g_pcal6408aDev, PCAL6408A_INITIAL_MASK))
-        {
-            status = SM_ERR_HARDWARE_ERROR;
-        }
-    }
+    // if (!PCAL6408A_Init(&g_pcal6408aDev, &pcal6408Config))
+    // {
+    //     status = SM_ERR_HARDWARE_ERROR;
+    // }
+    // else
+    // {
+    //     if (!PCAL6408A_IntMaskSet(&g_pcal6408aDev, PCAL6408A_INITIAL_MASK))
+    //     {
+    //         status = SM_ERR_HARDWARE_ERROR;
+    //     }
+    // }
 
     if (status == SM_ERR_SUCCESS)
     {
